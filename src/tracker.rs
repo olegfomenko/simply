@@ -1,11 +1,11 @@
 use itertools::{Either, Itertools};
 
-use simfony::debug::DebugSymbols;
-use simfony::jet::{source_type, target_type};
-use simfony::str::AliasName;
-use simfony::types::AliasedType;
-use simfony::value::StructuralValue;
-use simfony::{ResolvedType, Value};
+use simplicityhl::debug::DebugSymbols;
+use simplicityhl::jet::{source_type, target_type};
+use simplicityhl::str::AliasName;
+use simplicityhl::types::AliasedType;
+use simplicityhl::value::StructuralValue;
+use simplicityhl::{ResolvedType, Value};
 
 use simplicity::bit_machine::ExecTracker;
 use simplicity::ffi::ffi::UWORD;

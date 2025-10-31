@@ -137,7 +137,7 @@ dependencies = [
  "bitcoin-io",
  "bitcoin-units",
  "bitcoin_hashes",
- "hex-conservative 0.2.1",
+ "hex-conservative",
  "hex_lit",
  "secp256k1",
  "serde",
@@ -181,7 +181,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "bb18c03d0db0247e147a21a6faafd5a7eb851c743db062de72018b6b7e8e4d16"
 dependencies = [
  "bitcoin-io",
- "hex-conservative 0.2.1",
+ "hex-conservative",
  "serde",
 ]
 
@@ -546,12 +546,6 @@ name = "hex"
 version = "0.4.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "7f24254aa9a54b5c858eaee2f5bccdb46aaf0e486a595ed5fd8f86ba55232a70"
-
-[[package]]
-name = "hex-conservative"
-version = "0.1.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "212ab92002354b4819390025006c897e8140934349e8635c9b077f47b4dcbd20"
 
 [[package]]
 name = "hex-conservative"
@@ -1383,9 +1377,36 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "0fda2ff0d084019ba4d7c6f371c95d8fd75ce3524c3cb8fb653a3023f6323e64"
 
 [[package]]
-name = "simfony"
-version = "0.1.0"
-source = "git+https://github.com/m-kus/simfony?rev=4cfde3af4bee376403cebd9b9acefff7ec21fbff#4cfde3af4bee376403cebd9b9acefff7ec21fbff"
+name = "simplicity-lang"
+version = "0.5.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "525879699aba1f7f75c0d97355475072adeb0ed0530df4e18f23235252475e68"
+dependencies = [
+ "bitcoin",
+ "bitcoin_hashes",
+ "byteorder",
+ "elements",
+ "getrandom 0.2.16",
+ "hex-conservative",
+ "miniscript",
+ "santiago",
+ "simplicity-sys",
+]
+
+[[package]]
+name = "simplicity-sys"
+version = "0.5.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "3abf9c7d64c5bf45bb2fb966f3b0637d8c13c8d5cdfbd7587900421cb7584c49"
+dependencies = [
+ "bitcoin_hashes",
+ "cc",
+]
+
+[[package]]
+name = "simplicityhl"
+version = "0.2.0"
+source = "git+https://github.com/m-kus/simfony?rev=1ad18ff1ed9ba572f7fce4a304b9c7d691e21fd9#1ad18ff1ed9ba572f7fce4a304b9c7d691e21fd9"
 dependencies = [
  "base64",
  "clap",
@@ -1398,31 +1419,6 @@ dependencies = [
  "serde",
  "serde_json",
  "simplicity-lang",
-]
-
-[[package]]
-name = "simplicity-lang"
-version = "0.4.0"
-source = "git+https://github.com/m-kus/rust-simplicity?rev=9256c8433125145d643afd50e00a6670738ee749#9256c8433125145d643afd50e00a6670738ee749"
-dependencies = [
- "bitcoin",
- "bitcoin_hashes",
- "byteorder",
- "elements",
- "getrandom 0.2.16",
- "hex-conservative 0.1.2",
- "miniscript",
- "santiago",
- "simplicity-sys",
-]
-
-[[package]]
-name = "simplicity-sys"
-version = "0.4.0"
-source = "git+https://github.com/m-kus/rust-simplicity?rev=9256c8433125145d643afd50e00a6670738ee749#9256c8433125145d643afd50e00a6670738ee749"
-dependencies = [
- "bitcoin_hashes",
- "cc",
 ]
 
 [[package]]
@@ -1439,8 +1435,8 @@ dependencies = [
  "reqwest",
  "serde",
  "serde_json",
- "simfony",
  "simplicity-lang",
+ "simplicityhl",
  "tempfile",
  "walkdir",
  "which",

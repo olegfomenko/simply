@@ -1,7 +1,7 @@
 use anyhow::{Context, Result};
 use clap::Args;
 use serde::{Deserialize, Serialize};
-use simfony::{dummy_env, Arguments, CompiledProgram, SatisfiedProgram, WitnessValues};
+use simplicityhl::{dummy_env, Arguments, CompiledProgram, SatisfiedProgram, WitnessValues};
 use simplicity::human_encoding::Forest;
 use simplicity::jet::Elements;
 use simplicity::{BitIter, CommitNode};

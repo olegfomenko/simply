@@ -5,7 +5,7 @@ use elements::{
     Address, AssetId, AssetIssuance, LockTime, OutPoint, Script, Sequence, Transaction, TxIn,
     TxInWitness, TxOut, TxOutWitness,
 };
-use simfony::{dummy_env, CompiledProgram, WitnessValues};
+use simplicityhl::{dummy_env, CompiledProgram, WitnessValues};
 
 use crate::script::{create_script, simplicity_leaf_version, taproot_spending_info};
 

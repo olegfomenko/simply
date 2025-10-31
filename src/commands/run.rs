@@ -1,7 +1,7 @@
 use anyhow::Result;
 use clap::Args;
 use elements::{LockTime, Sequence};
-use simfony::dummy_env;
+use simplicityhl::dummy_env;
 use simplicity::{
     ffi::tests::{run_program, TestUpTo},
     BitMachine,

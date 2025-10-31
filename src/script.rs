@@ -4,7 +4,7 @@ use elements::{
     taproot::{LeafVersion, TaprootBuilder, TaprootSpendInfo},
     Address, AddressParams, Script,
 };
-use simfony::CompiledProgram;
+use simplicityhl::CompiledProgram;
 
 /// Create a Bitcoin script from a compiled Simplicity program
 pub fn create_script(program: &CompiledProgram) -> anyhow::Result<Script> {

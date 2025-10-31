@@ -1,5 +1,5 @@
 use anyhow::{Context, Result};
-use simfony::{Arguments, WitnessValues};
+use simplicityhl::{Arguments, WitnessValues};
 use std::{fs, path::PathBuf};
 
 /// Load witness from a JSON file.
